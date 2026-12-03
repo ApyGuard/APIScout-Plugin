@@ -5,6 +5,8 @@ workflow moves those lines under the new version.
 
 ## Unreleased
 
+## 0.1.14 - 2026-12-03
+
 ## 0.1.13 - 2026-12-02
 
 ## 0.1.12 - 2026-11-12
